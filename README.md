@@ -20,7 +20,7 @@ To build the contract and run the off-chain logic, you need the following:
 ### Prerequisites
 
 * **Node.js** (LTS version)
-* **Aiken** (Installed via `aichk`)
+* **Aiken** (Installed via `aikup`)
 * **Meshjs** 
 
 ### Installation Steps
